@@ -1,0 +1,8 @@
+google-adk
+google-generativeai
+python-dotenv
+pydantic
+pydantic-settings
+python-dateutil
+python-telegram-bot>=20.0
+
